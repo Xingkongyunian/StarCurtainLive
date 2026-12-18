@@ -1,0 +1,9 @@
+{
+  "name": "StarCurtainLive",
+  "version_number": "1.0.1",
+  "website_url": "",
+  "description": "实时相机投影模组：直接拍摄本地玩家真身，模型与全部装扮实时同步；正脸方向判定稳定，下蹲、起跳时不会误翻面；永远正脸，鼠标可拖动定位，纯客户端表现不影响联机。",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2100"
+  ]
+}
